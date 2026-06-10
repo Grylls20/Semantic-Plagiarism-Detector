@@ -1,0 +1,28 @@
+# Semantic Plagiarism Detector for C++ Competitive Programming Submissions
+# Core dependencies
+
+# Deep Learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Transformers / Pretrained Models
+transformers>=4.38.0
+accelerate>=0.28.0
+
+# AST Parsing
+tree-sitter>=0.21.3
+tree-sitter-cpp>=0.21.0
+
+# ML Evaluation & Visualisation
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+numpy>=1.26.0
+scipy>=1.12.0
+
+# Data handling
+datasets>=2.18.0
+pandas>=2.2.0
+
+# Utilities
+tqdm>=4.66.0

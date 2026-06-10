@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Model checkpoints / large files
+checkpoints/
+*.pt
+*.bin
+*.pth
+*.safetensors
+
+# OS files
+.DS_Store

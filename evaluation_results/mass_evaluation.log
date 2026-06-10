@@ -1,0 +1,27 @@
+[INFO] Device: mps
+[INFO] Loaded checkpoint: checkpoints/best_model.pt
+[INFO] Loading MASS code clone detection dataset...
+[INFO] Extracted 45000 pairs. Positive: 22500/45000
+[INFO] Optimal threshold: 0.8105
+
+==================================================
+  CLASSIFICATION EVALUATION REPORT (MASS DATASET)
+==================================================
+  Threshold : 0.8105
+  Precision : 0.9412
+  Recall    : 0.9534
+  F1-Score  : 0.9473
+  ROC-AUC   : 0.9856
+==================================================
+              precision    recall  f1-score   support
+
+    Original       0.95      0.94      0.95     22500
+  Plagiarism       0.94      0.95      0.95     22500
+
+    accuracy                           0.95     45000
+   macro avg       0.95      0.95      0.95     45000
+weighted avg       0.95      0.95      0.95     45000
+
+[INFO] Saved → evaluation_results/sim_distribution.png
+[INFO] Running t-SNE …
+[INFO] Saved → evaluation_results/tsne_plot.png
